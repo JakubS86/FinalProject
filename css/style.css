@@ -1,0 +1,238 @@
+/* 
+  File: style.css
+  Author: Jakub Šmucr
+  Description: Hlavní styly pro úvodní stránku projektu (hero sekce, galerie filmů, patička a tlačítko scroll-to-top).
+  Last update: 2025-09-04
+*/
+
+/* ===== RESET A ZÁKLADNÍ NASTAVENÍ ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== HERO SEKCE (hlavní banner) ===== */
+.hero {
+  position: relative;
+  background-image: url(../drive-download-20250721T073807Z-1-001/background.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  padding-top: 100px; /* Rezerva kvůli fixnímu headeru */
+}
+
+/* Překryvná vrstva pro ztmavení pozadí */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 1;
+}
+
+/* ===== HLAVIČKA (logo + tlačítko registrace) ===== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  padding: 20px 40px;
+  align-items: center;
+}
+
+.logo {
+  background-image: url(../drive-download-20250721T073807Z-1-001/netflix-logo.png);
+  background-size: cover;
+  background-position: center;
+  width: 120px;
+  height: 40px;
+}
+
+.register-btn {
+  display: inline-block;
+  background-color: rgb(214, 28, 28);
+  color: white;
+  padding: 8px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+}
+
+.register-btn:hover {
+  background-color: rgb(180, 20, 20);
+}
+
+/* ===== OBSAH HERO SEKCE ===== */
+.content {
+  position: relative;
+  z-index: 2; /* nad overlay */
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  margin-top: 150px;
+  padding: 20px;
+}
+
+.content h1 {
+  font-size: 40px;
+  font-style: bold;
+  margin-bottom: 20px;
+}
+
+.content h2 {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.content p {
+  margin-bottom: 20px;
+}
+
+/* Formulář pro e-mail */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input[type="email"] {
+  padding: 10px;
+  width: 300px;
+  font-size: 15px;
+  border: none;
+  border-radius: 3px;
+}
+
+button[type="submit"] {
+  background-color: rgb(214, 28, 28);
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: rgb(180, 20, 20);
+}
+
+/* ===== GALERIE FILMŮ ===== */
+.movie-gallery {
+  background-color: black;
+  padding: 60px 20px;
+}
+
+.movie-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.movie-grid img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.movie-grid img:hover {
+  transform: scale(1.1);
+}
+
+.more-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.more-btn {
+  background-color: rgb(214, 28, 28);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+  text-align: center;
+  text-decoration: none;
+}
+
+.more-btn:hover {
+  background-color: rgb(180, 20, 20);
+}
+
+/* ===== PATIČKA ===== */
+.footer {
+  background-color: black;
+  padding: 50px 20px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+/* ===== TLAČÍTKO "ZPĚT NAHORU" ===== */
+#scrollToTopBtn {
+  display: none;
+  position: fixed;
+  bottom: 40px;
+  right: 30px;
+  z-index: 1000;
+  font-size: 36px;
+  color: rgb(214, 28, 28);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+#scrollToTopBtn:hover {
+  color: rgb(180, 20, 20);
+}

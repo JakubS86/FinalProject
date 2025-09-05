@@ -1,0 +1,94 @@
+/* 
+  File: filmy.css
+  Author: Jakub Šmucr
+  Description: Styly pro stránku s filmy a filtrováním (hlavička, dropdown filtr, filmový grid).
+  Last update: 2025-09-04
+*/
+
+/* ===== ZÁKLADNÍ NASTAVENÍ STRÁNKY ===== */
+body {
+  margin: 0;
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding-top: 100px; /* Rezerva pro fixní hlavičku */
+}
+
+/* ===== HLAVIČKA ===== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  z-index: 999;
+}
+
+/* Logo */
+.logo {
+  background-image: url("drive-download-20250721T073807Z-1-001/netflix-logo.png");
+  background-size: cover;
+  background-position: center;
+  width: 120px;
+  height: 40px;
+}
+
+/* Tlačítko zpět na úvodní stránku */
+.back-btn {
+  background-color: rgb(214, 28, 28);
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 3px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: rgb(180, 20, 20);
+}
+
+/* ===== FILTR (DROPDOWN) ===== */
+.filter-container {
+  text-align: center;
+  margin: 30px 0;
+}
+
+#filmFilter {
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid red;
+  background-color: black;
+  color: white;
+}
+
+/* ===== GRID FILMŮ ===== */
+.film-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 0 20px 60px;
+}
+
+/* Obrázky filmů */
+.film-grid img {
+  width: 160px;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+  transform: rotate(5deg);
+  transition: transform 0.3s ease;
+  display: block;
+  margin: 5px;
+}
+
+/* Efekt při hoveru */
+#filmGrid img:hover {
+  transform: rotate(0deg) scale(1.05);
+}

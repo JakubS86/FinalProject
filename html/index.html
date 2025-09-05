@@ -1,0 +1,119 @@
+<!-- 
+  File: index.html
+  Author: Jakub Šmucr
+  Description: Úvodní stránka závěrečného projektu s hlavní nabídkou, galerií filmů a patičkou.
+  Last update: 2025-09-04
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Úvodní stránka</title>
+    <!-- Hlavní stylesheet -->
+    <link href="../css/style.css" rel="stylesheet" />
+    <!-- Font Awesome pro ikonky -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== HERO SEKCE (hlavní banner + registrace) ===== -->
+    <section class="hero">
+      <div class="header">
+        <!-- Logo projektu -->
+        <div class="logo"></div>
+        <!-- Tlačítko pro přechod na registraci -->
+        <a href="../html/registrace.html" class="register-btn">Registrace</a>
+      </div>
+
+      <!-- Překryvná vrstva (efekt přes pozadí) -->
+      <div class="overlay"></div>
+
+      <!-- Hlavní obsah hero sekce -->
+      <div class="content">
+        <h1>Neomezené sledování filmů, TV pořadů a dalšího obsahu</h1>
+        <h2>Už od 239 Kč. Zrušte kdykoli.</h2>
+        <p>
+          Jste připraveni se dívat? Pro vytvoření nebo obnovení členství zadejte
+          e-mail.
+        </p>
+        <!-- Formulář pro zadání e-mailu -->
+        <form id="e-mail-form">
+          <input type="email" placeholder="E-mailová adresa" required />
+          <button type="submit">Začít</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== GALERIE FILMŮ ===== -->
+    <section class="movie-gallery">
+      <div class="movie-grid">
+        <!-- Ukázkové obrázky filmů -->
+        <img
+          src="../drive-download-20250721T073807Z-1-001/avengers.jpg"
+          alt="avengers"
+        />
+        <img
+          src="../drive-download-20250721T073807Z-1-001/bugs-life.jpeg"
+          alt="bugs-life"
+        />
+        <img
+          src="../drive-download-20250721T073807Z-1-001/thor.jpeg"
+          alt="thor"
+        />
+      </div>
+      <div class="more-btn-wrapper">
+        <!-- Tlačítko pro přechod na stránku s více filmy -->
+        <a href="../html/filmy.html" class="more-btn">Najít další filmy</a>
+      </div>
+    </section>
+
+    <!-- ===== PATIČKA ===== -->
+    <footer class="footer">
+      <div class="footer-links">
+        <!-- Sloupec odkazů 1 -->
+        <ul>
+          <li><a href="#">Často kladené dotazy</a></li>
+          <li><a href="#">Vztahy s investory</a></li>
+          <li><a href="#">Jak se dívat</a></li>
+          <li><a href="#">Podnikové informace</a></li>
+          <li><a href="#">Právní oznámení</a></li>
+        </ul>
+        <!-- Sloupec odkazů 2 -->
+        <ul>
+          <li><a href="#">Centrum zákaznické podpory</a></li>
+          <li><a href="#">Kariéra</a></li>
+          <li><a href="#">Podmínky používání</a></li>
+          <li><a href="#">Kontaktujte nás</a></li>
+          <li><a href="#">Uvádí jedině Netflixi</a></li>
+        </ul>
+        <!-- Sloupec odkazů 3 -->
+        <ul>
+          <li><a href="#">Účet</a></li>
+          <li><a href="#">Uplatněte dárkové poukazy</a></li>
+          <li><a href="#">Soukromí</a></li>
+          <li><a href="#">Test rychlosti</a></li>
+          <li><a href="#">Reklamy</a></li>
+        </ul>
+        <!-- Sloupec odkazů 4 -->
+        <ul>
+          <li><a href="#">Pro média</a></li>
+          <li><a href="#">Koupit dárkové poukazy</a></li>
+          <li><a href="#">Nastavení souborů cookie</a></li>
+          <li><a href="#">Právní záruka</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- ===== TLAČÍTKO "ZPĚT NAHORU" ===== -->
+    <button id="scrollToTopBtn" title="Zpět nahoru">
+      <i class="fa-regular fa-circle-up"></i>
+    </button>
+
+    <!-- Připojený JavaScript -->
+    <script src="../js/script.js"></script>
+  </body>
+</html>

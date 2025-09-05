@@ -1,0 +1,55 @@
+<!-- 
+  File: registrace.html
+  Author: Jakub Šmucr
+  Description: Stránka pro registraci nového uživatele (formulář se základními údaji).
+  Last update: 2025-09-04
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registrace</title>
+    <!-- Připojený stylesheet pro registraci -->
+    <link rel="stylesheet" href="../css/registrace.css" />
+  </head>
+  <body>
+    <!-- ===== HLAVIČKA ===== -->
+    <header class="header">
+      <!-- Logo -->
+      <div class="logo"></div>
+      <!-- Odkaz zpět na úvodní stránku -->
+      <a href="../html/index.html" class="register-btn">Úvodní strana</a>
+    </header>
+
+    <!-- ===== FORMULÁŘ PRO REGISTRACI ===== -->
+    <form class="registration-form" id="registrationForm">
+      <!-- Křestní jméno -->
+      <input type="text" placeholder="Křestní jméno" required />
+
+      <!-- Příjmení -->
+      <input type="text" placeholder="Příjmení" required />
+
+      <!-- Přihlašovací email -->
+      <input type="email" placeholder="Přihlašovací email" required />
+
+      <!-- Heslo -->
+      <input type="password" placeholder="Vaše heslo" id="password" required />
+
+      <!-- Potvrzení hesla -->
+      <input
+        type="password"
+        placeholder="Heslo znovu"
+        id="confirmPassword"
+        required
+      />
+
+      <!-- Tlačítko pro odeslání -->
+      <button type="submit">Odeslat</button>
+    </form>
+
+    <!-- Připojený JavaScript pro validaci formuláře -->
+    <script src="../js/registrace.js"></script>
+  </body>
+</html>

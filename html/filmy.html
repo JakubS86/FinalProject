@@ -1,0 +1,48 @@
+<!-- 
+  File: filmy.html
+  Author: Jakub Šmucr
+  Description: Stránka s přehledem filmů a možností filtrování podle vybraných kategorií.
+  Last update: 2025-09-04
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filmy</title>
+    <!-- Připojený stylesheet pro stránku s filmy -->
+    <link href="../css/filmy.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- ===== HLAVIČKA ===== -->
+    <header class="header">
+      <!-- Logo -->
+      <div class="logo"></div>
+      <!-- Odkaz zpět na úvodní stránku -->
+      <a href="../html/index.html" class="back-btn">Úvodní strana</a>
+    </header>
+
+    <!-- ===== HLAVNÍ OBSAH ===== -->
+    <main>
+      <!-- Kontejner s filtrovacím dropdownem -->
+      <div class="filter-container">
+        <select id="filmFilter">
+          <!-- Kategorie filmů (ukázkové hodnoty) -->
+          <option value="girl">Girl</option>
+          <option value="boy">Boy</option>
+          <option value="queen">Queen</option>
+          <option value="king">King</option>
+          <option value="alien">Alien</option>
+          <option value="star">Star</option>
+        </select>
+      </div>
+
+      <!-- Grid, do kterého se dynamicky vykreslují filmy pomocí JS -->
+      <div class="film-grid" id="filmGrid"></div>
+    </main>
+
+    <!-- Připojený JavaScript pro obsluhu filtrování a vykreslení filmů -->
+    <script src="../js/filmy.js"></script>
+  </body>
+</html>
